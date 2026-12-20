@@ -1,0 +1,1 @@
+Copy the photos folder and photos.js into your website project (replace the old photos.js), then commit and push to GitHub. Vercel will redeploy and everyone who opens the link will see the photos.
